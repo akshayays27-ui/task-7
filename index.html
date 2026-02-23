@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 7 - Fetch API User Data</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>User Data from Public API</h1>
+        <p class="info-text">Fetching data from JSONPlaceholder API</p>
+        
+        <div class="button-container">
+            <button id="reloadBtn" class="reload-btn">Reload Data</button>
+            <span id="loading" class="loading hidden">Loading...</span>
+        </div>
+        
+        <div id="usersContainer" class="users-container">
+            <p class="placeholder">Click "Reload Data" to fetch user information...</p>
+        </div>
+        
+        <div id="errorContainer" class="error-container hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
